@@ -3,7 +3,7 @@ import { Route, Routes } from "react-router-dom"
 import HomePage from "./pages/HomePage"
 
 import Navbar from "./components/Navbar"
-import CreatePage from "./pages/createPage"
+import CreatePage from "./pages/CreatePage"
 
 function App() {
 
